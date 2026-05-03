@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+        }
+        body{
+            display:flex;
+            height:100vh;
+            justify-content:center;
+            align-items: center;
+            background-color:rgb(137, 179, 215);
+            
+        }
+        .div{
+            background:linear-gradient(#e66465, #9198e5);
+            height:200px;
+            margin:auto;
+            padding:20px;
+            box-sizing:border-box;
+            display:flex;
+            flex-direction:column;
+            align-items:center;
+            justify-content: center;
+            height:500px;
+            border-radius:10px;
+            
+        }
+        input{
+            width:250px;
+            height:50px;
+            border-radius: 10px;
+            border:none;
+            padding:5px;
+            font-size:18px;
+            text-align: center;
+        }
+        button{
+            font-weight:bold;
+            height:50px;
+            width:100px;
+            font-size:medium;
+            padding:5px;
+            background-color:rgba(236, 139, 139, 0.653);
+            border-radius: 10px;
+            margin:10px;
+            border:transparent;
+        }
+        h1{
+            margin:15px;
+            font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #919;
+        }
+        button:active{
+            background-color:rgba(236, 139, 139, 0.548);
+        }
+    </style>
+</head>
+<body>
+    <div class="div"> 
+        <h1>BUSINESS NAME GENERATOR</h1>
+        <input type="text" id="result">
+        <button onclick="generate()" id="generate">Generate</button>
+    </div>
+    <script>
+        function generate()
+        {
+            let word1=" tech smart bright";
+            let word2="solution labs system";
+            let word3="hub world network";
+
+            let random1=Math.floor(Math.random()*3);
+            let random2=Math.floor(Math.random()*3);
+            let random3=Math.floor(Math.random()*3);
+
+            let part="";
+            let part2="";
+            let part3="";
+            
+            if(random1==0){
+                part1="tech";
+            }
+            else if(random1==1){
+                part1="smart";
+            }
+            else{
+                part1="bright";
+            }
+
+            if(random2==0){
+                part2="solution";
+            } 
+            else if(random2==1){
+                part2="labs";
+            }
+            else{
+                part2="systems";
+            }
+
+            if(random3==0){
+                part3="hub";
+            }
+            else if(random3==1){
+                part3="world";
+            }
+            else{
+                part3="network";
+            }
+            let result=part1+ " "+part2+" "+part3;
+            document.getElementById("result").value=result;
+        }  
+
+    </script>
+</body>
+</html>
+</body>
+</html>
